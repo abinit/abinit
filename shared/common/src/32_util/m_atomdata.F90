@@ -563,7 +563,7 @@ subroutine atomdata_from_symbol(atom, symbol)
  case('Cf')
    amu=     249.0d0     ; rcov=1.42d0/Bohr_Ang ; znucl=98
  case('Es')
-   amu=     254.0d0     ; rcov=1.42d0/Bohr_Ang ; znucl=89
+   amu=     254.0d0     ; rcov=1.42d0/Bohr_Ang ; znucl=99
  case('Fm')
    amu=     253.0d0     ; rcov=1.42d0/Bohr_Ang ; znucl=100
  case('Md')

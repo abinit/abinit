@@ -281,7 +281,7 @@ subroutine prec_simple(ab_mover,forstr,hist,icycle,itime,iexit)
          period=4
        elseif ((Z>36).and.(Z<54))then
          period=5
-       elseif ((Z>55).and.(Z<86))then
+       elseif ((Z>54).and.(Z<86))then
          period=6
        else
 !        Here are the cases for atoms larger than Fr(87) and
